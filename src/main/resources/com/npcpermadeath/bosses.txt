@@ -60,6 +60,7 @@ Deranged archaeologist
 Dessourt
 Dessous
 Dharok the Wretched
+Diamond dragon
 Doom of Mokhaiotl
 Dreadnoth the Jellied
 Duke Sucellus
@@ -87,6 +88,7 @@ Glough
 Great Olm
 Grey golem
 Grotesque Guardians
+Grumm
 Guthan the Infested
 Hespori
 Ice demon
@@ -100,18 +102,22 @@ Karamel
 Karil the Tainted
 Kephri
 King Black Dragon
+King Horror
 Koschei the deathless
 Kraken
 Kree'arra
+Kroakar
 Lowerniel Drakan
 Mad Angel
 Maggot King
 Me
 Melzar the Mad
+Mire Lord
 Moia
 Moons of Peril
 Moss Guardian
 Muttadile
+Necromancer Morvain
 Nex
 Nezikchened
 Nylocas Vasilias
@@ -122,6 +128,7 @@ Pestilent Bloat
 Phantom Muspah
 Phosani's Nightmare
 Revenant maledictus
+Ripgut
 Royal Titans
 Salarin the twisted
 Sarachnis
